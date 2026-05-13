@@ -1,0 +1,9 @@
+# Optional: residential proxies for high-volume scraping (one per line)
+# Format: protocol://user:password@host:port
+#
+# Not required for moderate usage. The scraper works without proxies
+# thanks to TLS fingerprint impersonation and smart rate limiting.
+# Only needed if you're scraping thousands of reviews per session.
+
+# http://user:password@proxy1.example.com:8080
+# socks5://user:password@proxy2.example.com:1080
